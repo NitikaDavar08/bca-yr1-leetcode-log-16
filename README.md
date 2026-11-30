@@ -3,8 +3,6 @@ Tracked 16 completed BCA first-year LeetCode practice submissions across arrays,
 
 # BCA First Year — LeetCode Practice Submissions
 
-# BCA First Year — LeetCode Practice Submissions
-
 | # | Problem # | Problem Name | Submission Link |
 |---|---|---|---|
 | 1 | 412 | Fizz Buzz | [View Submission](https://leetcode.com/submissions/detail/2206462458/) |
